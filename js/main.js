@@ -84,3 +84,23 @@ function esDivisiblePorCinco (num) {
 console.log(esDivisiblePorCinco(18));
 console.log(esDivisiblePorCinco(90));
 */
+/*
+function clasificarNota (num) {
+    if (num >= 90) {
+        return console.log("excelente");
+    }
+    if (num < 90 && num >= 70) {
+        return console.log("buena");
+    }
+    if (num < 70 && num >= 50) {
+        return console.log("regular");
+    }
+    if (num < 50) {
+        return console.log("cateado");
+    }
+}
+clasificarNota(55)
+clasificarNota(45)
+clasificarNota(85)
+clasificarNota(65)
+*/

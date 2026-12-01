@@ -1,5 +1,9 @@
 //ejercicio 1//
 
+//capturo elementos DOM
+const introduce = document.getElementById("introduceNumero");
+const boton = document.getElementById("botonVerificar");
+const parrafoResultado = document.getElementById("resultado");
 
 function verificarNumero (num){
 
@@ -8,16 +12,22 @@ function verificarNumero (num){
     } 
 
     if (num > 0) {
-        return console.log(`el ${num} es positivo`)
+        return `el numero ${num} es positivo`
     }
     else if (num < 0) {
-        return console.log(`el ${num} es negativo`)
+        return `el numero ${num} es negativo`
     }
     else {
-        return console.log(`el ${num} es cero`)
+        return `el numero ${num} es cero`
     }
     
 }
+boton.addEventListener("click", function() {
+    const valorNum = parseFloat(introduce.value);//el valor introduce entra como texto y parseFloat lo convierte a numero
+    const mensaje = verificarNumero(valorNum);//llama a la funcion
+      parrafoResultado.textContent = mensaje;//muestra resultado
+});
+
 /*
 verificarNumero("8")
 verificarNumero(5)

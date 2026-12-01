@@ -1,7 +1,12 @@
 //ejercicio 1//
 
-
+/*
 function verificarNumero (num){
+
+    if (typeof num !== "number" || isNaN(num)) {
+        return "error: debes ingresar un numero";
+    } 
+
     if (num > 0) {
         return console.log(`el ${num} es positivo`)
     }
@@ -10,11 +15,20 @@ function verificarNumero (num){
     }
     else {
         return console.log(`el ${num} es cero`)
-    } 
+    }
+    
 }
+
+verificarNumero("8")
+verificarNumero(5)
+verificarNumero(0)
+verificarNumero(-1)
+verificarNumero(O) // una O mayuscula vamos a añadir si un valor recibido es valido
+*/
+
 //ejercicio 2//
 
-
+/*
 function puedeVotar (edad) {
     if (edad < 18) {
         return (`no puede votar`)
@@ -24,4 +38,24 @@ function puedeVotar (edad) {
     return (`puede votar`)
     }
 }
-console.log(puedeVotar()) 
+console.log(puedeVotar(17)) 
+*/
+
+//ejercicio 3
+
+function mayorDeDos (num1, num2) {
+    if (typeof num1 !== "number" || typeof num2 !== "number" || isNaN(num1) || isNaN(num2)) {
+        return "error: debes poner numeros";
+    }
+    if (num1 > num2) {
+        return num1;
+    } else if (num1 < num2) {
+        return num2;
+    } else {
+        return "son iguales"; 
+    }
+}
+console.log(mayorDeDos("a", "b"));
+
+console.log(mayorDeDos(9, 9));
+

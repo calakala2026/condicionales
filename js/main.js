@@ -61,7 +61,7 @@ console.log(mayorDeDos(9, 9));
 */
 //ejercicio 3 con operador condicional ternario
 
-
+/*
 function mayorDeDos(a, b) {
     return a > b ? a : a < b ? b : "son iguales";
 }
@@ -70,5 +70,17 @@ console.log(mayorDeDos(5, 6));
 
 console.log(mayorDeDos(3, 7));
 console.log(mayorDeDos(3, 3));
-//ejercicio 4
+*/
 
+//ejercicio 4
+/*
+function esDivisiblePorCinco (num) {
+    if (num % 5 === 0) {
+        return true;
+    } else {
+        return false;
+    }
+}
+console.log(esDivisiblePorCinco(18));
+console.log(esDivisiblePorCinco(90));
+*/

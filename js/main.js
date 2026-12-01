@@ -1,6 +1,6 @@
 //ejercicio 1//
 
-/*
+
 function verificarNumero (num){
 
     if (typeof num !== "number" || isNaN(num)) {
@@ -18,17 +18,17 @@ function verificarNumero (num){
     }
     
 }
-
+/*
 verificarNumero("8")
 verificarNumero(5)
 verificarNumero(0)
 verificarNumero(-1)
 verificarNumero("O") // una O mayuscula vamos a añadir si un valor recibido es valido
-*/
+
 
 //ejercicio 2//
 
-/*
+
 function puedeVotar (edad) {
     if (edad < 18) {
         return (`no puede votar`)
@@ -39,10 +39,12 @@ function puedeVotar (edad) {
     }
 }
 console.log(puedeVotar(17)) 
-*/
+
+
+
 
 //ejercicio 3
-/*
+
 function mayorDeDos (num1, num2) {
     if (typeof num1 !== "number" || typeof num2 !== "number" || isNaN(num1) || isNaN(num2)) {
         return "error: debes poner numeros";
@@ -58,10 +60,10 @@ function mayorDeDos (num1, num2) {
 console.log(mayorDeDos("a", "b"));
 
 console.log(mayorDeDos(9, 9));
-*/
+
 //ejercicio 3 con operador condicional ternario
 
-/*
+
 function mayorDeDos(a, b) {
     return a > b ? a : a < b ? b : "son iguales";
 }
@@ -70,10 +72,10 @@ console.log(mayorDeDos(5, 6));
 
 console.log(mayorDeDos(3, 7));
 console.log(mayorDeDos(3, 3));
-*/
+
 
 //ejercicio 4
-/*
+
 function esDivisiblePorCinco (num) {
     if (num % 5 === 0) {
         return true;
@@ -83,8 +85,8 @@ function esDivisiblePorCinco (num) {
 }
 console.log(esDivisiblePorCinco(18));
 console.log(esDivisiblePorCinco(90));
-*/
-/*
+
+
 function clasificarNota (num) {
     if (num >= 90) {
         return console.log("excelente");

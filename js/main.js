@@ -35,11 +35,16 @@ verificarNumero(0)
 verificarNumero(-1)
 verificarNumero("O") // una O mayuscula vamos a añadir si un valor recibido es valido
 
-
+*/
 //ejercicio 2//
 
 
 function puedeVotar (edad) {
+
+    if (typeof edad !== "number" || isNaN(edad) || edad < 0) {
+        return "Introduce otra vez la edad";
+    }
+    
     if (edad < 18) {
         return (`no puede votar`)
     }
@@ -48,11 +53,14 @@ function puedeVotar (edad) {
     return (`puede votar`)
     }
 }
-console.log(puedeVotar(17)) 
 
 
 
+//console.log(puedeVotar(17)) 
 
+
+
+/*
 //ejercicio 3
 
 function mayorDeDos (num1, num2) {
